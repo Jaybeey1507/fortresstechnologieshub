@@ -4,10 +4,9 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Sales Development Representative | Fortress Technologies Hub Inc.</title>
-<meta name="description" content="The Sales Development Representative role at Fortress Technologies Hub is not currently accepting applications. See our open roles and Sales Partner Program.">
+<meta name="description" content="Part-time Sales Development Representative role at Fortress Technologies Hub, remote in the Greater Toronto Area. Hourly pay plus commission on every client you bring in for API Fortress.">
 <meta name="keywords" content="sales development representative Toronto, part-time sales job Toronto, SDR job Toronto, remote sales job GTA, API Fortress">
 <meta name="author" content="Fortress Technologies Hub Inc.">
-<meta name="robots" content="noindex">
 <meta property="og:title" content="Sales Development Representative | Fortress Technologies Hub Inc.">
 <meta property="og:description" content="Part-time Sales Development Representative, remote in the Greater Toronto Area. Hourly pay plus commission.">
 <meta property="og:image" content="https://res.cloudinary.com/dto5xuo7t/image/upload/v1773892772/logo_xoq717.png">
@@ -107,13 +106,6 @@ nav a.active{color:var(--white);background:rgba(20,71,230,.15);}
 .r-tag.type{background:rgba(20,71,230,.12);border:1px solid rgba(20,71,230,.3);color:var(--blue);}
 .r-tag.loc{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.25);color:var(--green);}
 .r-tag.open{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.25);color:var(--green);}
-.r-tag.closed{background:rgba(255,255,255,.04);border:1px solid var(--rule-2);color:var(--ice-mute);}
-.closed-box{border:1px solid var(--rule);padding:40px 36px;max-width:760px;}
-.closed-box p{color:var(--ice-dim);font-size:.97rem;line-height:1.8;margin-bottom:16px;}
-.closed-box p:last-child{margin-bottom:0;}
-.closed-box a{color:var(--blue);text-decoration:none;font-weight:600;}
-.closed-box a:hover{text-decoration:underline;}
-@media(max-width:960px){.closed-box{padding:28px 22px;}}
 .open-pip{width:5px;height:5px;border-radius:50%;background:var(--green);animation:pip 2s ease-in-out infinite;flex-shrink:0;}
 @keyframes pip{0%,100%{opacity:1}50%{opacity:.3}}
 .role-right .apply-anchor{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:var(--white);padding:12px 24px;border-radius:7px;font-weight:700;font-size:.87rem;text-decoration:none;transition:all .25s;border:1px solid rgba(255,255,255,.15);}
@@ -374,11 +366,11 @@ footer{position:relative;z-index:1;padding:72px 56px 40px;}
         <div class="role-tags">
           <span class="r-tag type">Part-Time Employee</span>
           <span class="r-tag loc">📍 Remote, Greater Toronto Area</span>
-          <span class="r-tag closed">Position Filled</span>
+          <span class="r-tag open"><span class="open-pip"></span>Actively Hiring</span>
         </div>
       </div>
       <div class="role-right">
-        <a href="/careers" class="apply-anchor">View open roles →</a>
+        <a href="#apply-sdr" class="apply-anchor">Apply Now →</a>
       </div>
     </div>
 
@@ -447,12 +439,146 @@ footer{position:relative;z-index:1;padding:72px 56px 40px;}
 
 <section class="s form-wrap" id="apply-sdr">
   <div class="form-inner reveal">
-    <span class="s-label">Applications Closed</span>
-    <h2>This role is no more accepting applications</h2>
-    <div class="closed-box">
-      <p>Thank you for your interest in the Sales Development Representative role. We are not accepting applications for this position at this time.</p>
-      <p>If you applied, thank you. We have reviewed every application we received.</p>
-      <p>Interested in selling API Fortress on your own schedule? Our <a href="/careers/sales-partner">Sales Partner Program</a> is open, or see all <a href="/careers">open roles</a>.</p>
+    <span class="s-label">Apply Now</span>
+    <h2>Sales Development Representative Application</h2>
+    <p>Fill out the form below to apply for the part-time Sales Development Representative role. We review every application personally and will contact shortlisted candidates within 5 business days.</p>
+    <p class="access-note">Accommodations are available on request for candidates taking part in all aspects of the selection process. Email info@fortresstechnologieshub.com to let us know what you need.</p>
+
+    <!-- NETLIFY FORM: sales-development-application -->
+    <form
+      class="app-form"
+      id="sdr-application"
+      name="sales-development-application"
+      method="POST"
+      data-netlify="true"
+      enctype="multipart/form-data"
+    >
+      <input type="hidden" name="form-name" value="sales-development-application"/>
+      <input type="hidden" name="subject" data-remove-prefix value="New application: Sales Development Representative"/>
+
+      <div class="form-block-title">Personal Information</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="sdr_full_name">Full Legal Name <span class="req">*</span></label>
+          <input type="text" id="sdr_full_name" name="full_name" placeholder="Your full legal name" required/>
+        </div>
+        <div class="form-group">
+          <label for="sdr_email">Email Address <span class="req">*</span></label>
+          <input type="email" id="sdr_email" name="email" placeholder="your@email.com" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="sdr_phone">Phone Number <span class="req">*</span></label>
+          <input type="tel" id="sdr_phone" name="phone" placeholder="+1 (123) 456-7890" required/>
+        </div>
+        <div class="form-group">
+          <label for="sdr_city">City in the Greater Toronto Area <span class="req">*</span></label>
+          <input type="text" id="sdr_city" name="city" placeholder="For example: Toronto, Mississauga, Markham" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="sdr_linkedin">LinkedIn Profile URL <span class="req">*</span></label>
+        <input type="url" id="sdr_linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile" required/>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <div class="form-block-title">Eligibility and Availability</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="sdr_work_eligible">Are you legally eligible to work in Canada? (We will verify this before your start date) <span class="req">*</span></label>
+          <select id="sdr_work_eligible" name="work_eligible" required>
+            <option value="" disabled selected>Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="sdr_schedule">Are you available to work 15 hours per week on weekdays, during business hours? <span class="req">*</span></label>
+          <select id="sdr_schedule" name="schedule_available" required>
+            <option value="" disabled selected>Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="sdr_start_date">Earliest start date <span class="req">*</span></label>
+        <input type="date" id="sdr_start_date" name="start_date" required/>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <div class="form-block-title">Your Sales Experience</div>
+      <div class="form-group">
+        <label for="sdr_experience_years">Years of B2B outbound sales or business development experience <span class="req">*</span></label>
+        <select id="sdr_experience_years" name="experience_years" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="Less than 1 year">Less than 1 year</option>
+          <option value="1 to 2 years">1 to 2 years</option>
+          <option value="3 to 5 years">3 to 5 years</option>
+          <option value="More than 5 years">More than 5 years</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="sdr_recent_role">Most recent sales role <span class="req">*</span></label>
+        <input type="text" id="sdr_recent_role" name="recent_role" placeholder="Company, your title, dates, and what you sold" required/>
+      </div>
+      <div class="form-group">
+        <label for="sdr_targets_results">What was your monthly target in your last sales role (meetings booked or revenue), and how often did you hit it? <span class="req">*</span></label>
+        <textarea id="sdr_targets_results" name="targets_results" placeholder="Give the actual numbers." style="min-height:90px;" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="sdr_what_sold">Have you sold software, SaaS, cybersecurity, or other technical products? What did you sell, to which roles (for example CTOs, IT directors, engineering leads), and at what price range? <span class="req">*</span></label>
+        <textarea id="sdr_what_sold" name="what_sold" placeholder="Be specific about the product, the buyer roles, and typical deal sizes." required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="sdr_tech_familiarity">How familiar are you with APIs and cybersecurity? <span class="req">*</span></label>
+        <select id="sdr_tech_familiarity" name="tech_familiarity" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="None">None</option>
+          <option value="Basic understanding">Basic understanding</option>
+          <option value="Working knowledge">Working knowledge</option>
+          <option value="Hands-on technical experience">Hands-on technical experience</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="sdr_explain_api">In 2 to 3 sentences, explain what an API is and why a company would need to protect it, as you would to a busy business owner <span class="req">*</span></label>
+        <textarea id="sdr_explain_api" name="explain_api" placeholder="Keep it simple and focused on business value." style="min-height:100px;" required></textarea>
+      </div>
+      <hr class="form-divider"/>
+
+      <div class="form-block-title">Short Writing Exercise</div>
+      <div class="form-group">
+        <label for="sdr_demo_email">Write the first email you would send to the CTO of a Toronto fintech company to book a 20 minute API Fortress demo <span class="req">*</span></label>
+        <textarea id="sdr_demo_email" name="demo_email" placeholder="4 to 6 sentences. Include a subject line." required></textarea>
+        <span class="form-hint">This is the most important part of the application. Write it yourself, the way you would actually send it.</span>
+      </div>
+      <hr class="form-divider"/>
+
+      <div class="form-block-title">Resume and Extras</div>
+      <div class="form-group">
+        <label for="sdr_resume">Resume <span class="req">*</span></label>
+        <input type="file" id="sdr_resume" name="resume" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required/>
+        <span class="form-hint">PDF or Word, up to 2 MB.</span>
+      </div>
+      <div class="form-group">
+        <label for="sdr_additional">Anything else you want us to know? <span class="opt">(Optional)</span></label>
+        <textarea id="sdr_additional" name="additional" placeholder="Any other context or questions." style="min-height:100px;"></textarea>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="submit-btn" id="sdr-submit-btn">Submit Application</button>
+        <p class="submit-note">We review every application personally. Shortlisted candidates will be contacted within 5 business days to arrange a video call.</p>
+      </div>
+      <p class="form-error" id="sdr-form-error"></p>
+    </form>
+
+    <div class="form-success" id="sdr-form-success">
+      <div class="success-icon">✓</div>
+      <h3>Application Received</h3>
+      <p>Thank you for applying. We have received your application and will review it carefully. If you are shortlisted, you will hear from us within 5 business days at the email address you provided.</p>
     </div>
   </div>
 </section>
